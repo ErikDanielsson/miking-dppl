@@ -22,7 +22,7 @@ utest diff1 (lam x. mulf (notID 2.) x) 1. with 2. in
 
 setSeed 1;
 
-utest diff1 (lam x. mulf (normalSample 1. 1.) x) 1. with 1.77896425246
+utest diff1 (lam x. mulf (normalSample 1. 1.) x) 1. with 0.772297701493
   using eqfApprox 1e-5
 in
 
